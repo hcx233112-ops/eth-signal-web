@@ -1,0 +1,4 @@
+# Site retired: deploy nothing except the 404 page. Source stays in git.
+*
+!vercel.json
+!404.html
